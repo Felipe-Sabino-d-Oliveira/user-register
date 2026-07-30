@@ -1,0 +1,3 @@
+[submodule "password-analyzer"]
+	path = password-analyzer
+	url = https://github.com/ded3v/password-analyzer.git
